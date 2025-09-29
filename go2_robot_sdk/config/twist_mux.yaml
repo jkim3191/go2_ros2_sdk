@@ -1,4 +1,4 @@
-/teleop_node:
+teleop_node:
   ros__parameters:
     axis_linear:
       x: 1
@@ -8,14 +8,15 @@
       y: 0.5
 
     axis_angular:
-      yaw: 6
+      yaw: 3
     scale_angular:
-      yaw: 1.0
+      yaw: 0.5
 
-    require_enable_button: false
+    enable_button: 5
+    require_enable_button: true
 
 
-/twist_mux:
+twist_mux:
   ros__parameters:
     topics:
       joy:
