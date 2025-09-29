@@ -250,7 +250,8 @@ class Go2NodeFactory:
             Node(
                 package='teleop_twist_joy',
                 executable='teleop_node',
-                name='go2_teleop_node',
+                # name='go2_teleop_node',
+                name='teleop_node',
                 condition=IfCondition(with_joystick),
                 parameters=[self.config.config_paths['twist_mux']],
             ),
